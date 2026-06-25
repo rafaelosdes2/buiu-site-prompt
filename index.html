@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Senhas Seguras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background"></div>
+
+<div class="container">
+    <div class="card">
+
+        <div class="top-bar">
+            <h1>🔐 Gerador de Senhas Seguras</h1>
+
+            <button id="themeToggle" class="theme-btn">
+                <svg viewBox="0 0 24 24">
+                    <path d="M12 3a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0V4a1 1 0 0 1 1-1zm0 15a1 1 0 0 1 1 1v1a1 1 0 1 1-2 0v-1a1 1 0 0 1 1-1zm9-7a1 1 0 0 1-1 1h-1a1 1 0 1 1 0-2h1a1 1 0 0 1 1 1zM6 12a1 1 0 0 1-1 1H4a1 1 0 1 1 0-2h1a1 1 0 0 1 1 1zm10.95-5.536a1 1 0 0 1 1.414 0l.707.707a1 1 0 0 1-1.414 1.414l-.707-.707a1 1 0 0 1 0-1.414zM6.343 17.657a1 1 0 0 1 1.414 0l.707.707a1 1 0 1 1-1.414 1.414l-.707-.707a1 1 0 0 1 0-1.414zM18.364 18.364a1 1 0 0 1-1.414 0l-.707-.707a1 1 0 0 1 1.414-1.414l.707.707a1 1 0 0 1 0 1.414zM7.757 7.757a1 1 0 0 1-1.414 0l-.707-.707A1 1 0 1 1 7.05 5.636l.707.707a1 1 0 0 1 0 1.414z"/>
+                    <circle cx="12" cy="12" r="4"/>
+                </svg>
+            </button>
+        </div>
+
+        <div class="password-box">
+            <input type="text" id="password" readonly>
+
+            <button id="copyBtn" class="icon-btn">
+                📋
+            </button>
+        </div>
+
+        <div class="slider-area">
+            <div class="slider-header">
+                <span>Tamanho</span>
+                <span id="lengthValue">16</span>
+            </div>
+
+            <input
+                type="range"
+                min="4"
+                max="64"
+                value="16"
+                id="lengthSlider">
+        </div>
+
+        <div class="options">
+
+            <label>
+                <input type="checkbox" id="uppercase" checked>
+                Letras Maiúsculas (A-Z)
+            </label>
+
+            <label>
+                <input type="checkbox" id="lowercase" checked>
+                Letras Minúsculas (a-z)
+            </label>
+
+            <label>
+                <input type="checkbox" id="numbers" checked>
+                Números (0-9)
+            </label>
+
+            <label>
+                <input type="checkbox" id="symbols" checked>
+                Símbolos (!@#$%)
+            </label>
+
+        </div>
+
+        <button id="generateBtn" class="generate-btn">
+            Gerar Nova Senha
+        </button>
+
+        <div class="strength-section">
+
+            <div class="strength-header">
+                <span id="strengthText">Extremamente Forte</span>
+                <span id="score">100/100</span>
+            </div>
+
+            <div class="strength-bar">
+                <div id="strengthFill"></div>
+            </div>
+
+        </div>
+
+        <div class="stats">
+
+            <div class="stat-card">
+                <h3>Nível</h3>
+                <p id="level">Extremamente Forte</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Tempo para Quebra</h3>
+                <p id="crackTime">Séculos</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Combinações</h3>
+                <p id="combinations">0</p>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
